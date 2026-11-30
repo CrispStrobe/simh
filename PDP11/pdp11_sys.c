@@ -112,7 +112,9 @@ extern DEVICE ta_dev;
 #ifdef USE_DISPLAY
 extern DEVICE vt_dev;
 #endif
+#ifndef BW_PDP11_WASM_HEADLESS
 extern DEVICE xq_dev, xqb_dev;
+#endif
 extern DEVICE xu_dev, xub_dev;
 extern DEVICE ke_dev;
 extern DEVICE kg_dev;
@@ -198,8 +200,10 @@ DEVICE *sim_devices[] = {
 #ifdef USE_DISPLAY
     &vt_dev,
 #endif
+#ifndef BW_PDP11_WASM_HEADLESS
     &xq_dev,
     &xqb_dev,
+#endif
     &xu_dev,
     &xub_dev,
     &kg_dev,
